@@ -6,7 +6,7 @@ My personal portfolio website, built with plain HTML, CSS and a little JavaScrip
 <!-- Add a screenshot: save it as screenshot.png in this folder, then uncomment the line below -->
 <!-- ![Portfolio preview](screenshot.png) -->
 
-**Live site:** _add your link here after publishing (for example `https://yourusername.github.io`)_
+**Live site:** https://aiahdea.vercel.app/
 
 ## Features
 
@@ -57,9 +57,7 @@ The site is static, so it can be hosted for free:
 
 ## Contact
 
-- Email: you@example.com
-- Instagram: _add link_
-- Facebook: _add link_
+- Email: aiahdea.works@gmail.com
 
 ## License
 
