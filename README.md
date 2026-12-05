@@ -35,13 +35,6 @@ My personal portfolio website, built with plain HTML, CSS and a little JavaScrip
 └── README.md
 ```
 
-## Run it locally
-
-No install or build step is needed.
-
-1. Download or clone this repository.
-2. Open `index.html` in your browser.
-
 ## Customize
 
 - **Colours:** edit the variables at the top of `style.css`. Light theme is in `:root`, dark theme is in `[data-theme="dark"]` (`--accent`, `--paper`, `--ink`).
@@ -51,13 +44,6 @@ No install or build step is needed.
 - **Contact details:** update the email and social links in the footer.
 - **Opening commissions:** the Services, How it works and commission form sections are saved in a comment inside `index.html`, with steps for restoring them.
 
-## Deploy
-
-The site is static, so it can be hosted for free:
-
-- **Vercel** (current): connect this repo, or drag and drop the folder.
-- **GitHub Pages:** Settings → Pages → select the `main` branch → Save.
-- **Netlify:** drag and drop the folder, or connect this repo.
 
 ## Contact
 
